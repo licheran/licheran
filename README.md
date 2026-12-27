@@ -18,6 +18,11 @@ A pixel-art tree that lives on the Raspberry Pi serving it: the Pi's temperature
  
 `TypeScript` `nginx` `GitHub Actions` `Tailscale` `Raspberry Pi`
  
+### Smaller projects
+
+- **[mnist-from-scratch](https://github.com/licheran/mnist-from-scratch):** a neural network that reads handwritten digits, built with only NumPy. It gets 98% of the test images right.
+- **[max-flow](https://github.com/licheran/max-flow):** maximum flow in Java using Edmonds-Karp, with one known error explained.
+
 ## Right now
  
 My final-year research project looks at how neural networks lose accuracy when their weights are squeezed to very few bits, and whether growing the network in the right places wins it back. I presented early results at ICIET 2026, a conference at the University of Sri Jayewardenepura. The code stays private until it has been marked.
